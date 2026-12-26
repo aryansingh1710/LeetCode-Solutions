@@ -1,33 +1,16 @@
 import java.util.*;
 class Solution {
     public int[] twoSum(int[] nums, int target) {
-        int n=nums.length;
-        
-        ArrayList<int[]> pair=new ArrayList<>();
+        HashMap<Integer,Integer> map=new HashMap<>();
 
-        for(int i=0;i<n;i++){
-            pair.add(new int[]{nums[i],i});
+        for (int i=0;i<nums.length;i++){
+            int needed=target-nums[i];
+
+            if(map.containsKey(needed)){
+                return new int[]{map.get(needed),i};
+            }
+            map.put(nums[i],i);
         }
-
-        pair.sort((a,b)->Integer.compare(a[0],b[0]));
-
-        int left=0;
-        int right=pair.size()-1;
-
-        while(left<right){
-            int sum=pair.get(left)[0]+pair.get(right)[0];
-
-            if(sum==target){
-                return new int[]{pair.get(left)[1],pair.get(right)[1]};
-            }
-            else if(sum<target){
-                left++;
-            }
-            else{
-                right--;
-            }
-        }
-
         return new int[]{-1,-1};
     }
 }

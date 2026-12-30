@@ -10,7 +10,7 @@ class Solution {
            while(map.size()>2){
              map.put(f[left],map.get(f[left])-1);
              if(map.get(f[left])==0){
-                map.remove(f[left++]);
+                map.remove(f[left]);
              }
             
            } 

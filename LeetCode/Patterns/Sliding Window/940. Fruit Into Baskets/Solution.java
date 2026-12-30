@@ -12,6 +12,7 @@ class Solution {
              if(map.get(f[left])==0){
                 map.remove(f[left]);
              }
+             left++;
             
            } 
 

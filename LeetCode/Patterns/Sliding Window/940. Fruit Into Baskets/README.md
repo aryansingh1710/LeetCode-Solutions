@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/fruit-into-baskets/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 💡 Tags
 Array, Hash Table, Sliding Window
 
 ### 🚀 Performance
-- **Runtime:** 39 ms
-- **Memory:** 84.8 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

@@ -1,43 +1,24 @@
 class Solution {
-
-    public int find(int[] freq) {
-        int maxCount = -1;
-
-        for (int i = 0; i < 256; i++) {
-            maxCount = Math.max(maxCount, freq[i]);
-        }
-
-        return maxCount;
-    }
-
     public int characterReplacement(String s, int k) {
-        int n = s.length();
-        int[] freq = new int[256];
+        HashMap<Character,Integer> map=new HashMap<>();
+        int n=s.length();
+        int left=0;
+        int maxfreq=0;
+        int maxlen=0;
+        
+        for(int right=0;right<n;right++){
+            map.put(s.charAt(right),map.getOrDefault(s.charAt(right),0)+1);
+            maxfreq=Math.max(map.get(s.charAt(right)),maxfreq);
 
-        int low = 0;
-        int res = Integer.MIN_VALUE;
-
-        for (int high = 0; high < n; high++) {
-
-            freq[s.charAt(high)]++;
-
-            int maxCount = find(freq);
-            int len = high - low + 1;
-            int diff = len - maxCount;
-
-            while (diff > k) {
-                freq[s.charAt(low)]--;
-                low++;
-
-                maxCount = find(freq);
-                len = high - low + 1;
-                diff = len - maxCount;
+            while((right-left+1)-maxfreq>k){
+                map.put(s.charAt(left),map.get(s.charAt(left))-1);
+                if(map.get(s.charAt(left))==0){
+                    map.remove(s.charAt(left));
+                }
+                left++;
             }
-
-            len = high - low + 1;
-            res = Math.max(res, len);
+            maxlen=Math.max(maxlen,right-left+1);
         }
-
-        return res;
+        return maxlen;
     }
 }

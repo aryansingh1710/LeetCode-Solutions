@@ -8,8 +8,8 @@
 Hash Table, String, Sliding Window
 
 ### 🚀 Performance
-- **Runtime:** 96 ms
-- **Memory:** 46.1 MB
+- **Runtime:** 33 ms
+- **Memory:** 47.4 MB
 
 ---
 

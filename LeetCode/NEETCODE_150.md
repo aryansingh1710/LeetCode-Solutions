@@ -33,7 +33,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Longest Repeating Character Replacement](./Java/Medium/424. Longest Repeating Character Replacement/)
 - [x] [Permutation in String](./Java/Medium/567. Permutation in String/)
 - [ ] Minimum Window Substring
-- [x] [Sliding Window Maximum](./Java/Hard/Sliding Window Maximum/)
+- [x] [Sliding Window Maximum](./Java/Hard/239. Sliding Window Maximum/)
 
 ### 📂 Stack
 - [ ] Valid Parentheses

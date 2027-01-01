@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 7 / 150 (4.7%)
+- **Completed:** 8 / 150 (5.3%)
 
 ---
 
@@ -31,7 +31,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Best Time to Buy and Sell Stock
 - [x] [Longest Substring Without Repeating Characters](./Java/Medium/3. Longest Substring Without Repeating Characters/)
 - [x] [Longest Repeating Character Replacement](./Java/Medium/424. Longest Repeating Character Replacement/)
-- [ ] Permutation in String
+- [x] [Permutation in String](./Java/Medium/Permutation in String/)
 - [ ] Minimum Window Substring
 - [ ] Sliding Window Maximum
 

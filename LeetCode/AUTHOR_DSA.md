@@ -157,7 +157,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [3Sum](./Java/Medium/15. 3Sum/)
 - [x] [4Sum](./Java/Medium/18. 4Sum/)
 - [ ] Subarray Sum Equals K
-- [x] [Subarray Product Less Than K](./Java/Medium/Subarray Product Less Than K/)
+- [x] [Subarray Product Less Than K](./Java/Medium/713. Subarray Product Less Than K/)
 - [ ] Maximum Length of Subarray With Positive Product
 - [ ] Split Array into Consecutive Subsequences
 

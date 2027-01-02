@@ -1,6 +1,6 @@
 # 📝 Second Largest Digit in a String (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/second-largest-digit-in-a-string/?envType=daily-question&envId=2027-01-02)
+🔗 [Problem Link](https://leetcode.com/problemset/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -8,7 +8,7 @@
 No tags found
 
 ### 🚀 Performance
-- **Runtime:** N/A
+- **Runtime:** Successfully Evaluated
 - **Memory:** N/A
 
 ---
